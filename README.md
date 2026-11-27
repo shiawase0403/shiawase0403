@@ -1,5 +1,4 @@
-this is shiawase.
-working for shs su.
+This is shiawase.
 
 <!---
 shiawase0403/shiawase0403 is a ✨ special ✨ repository because its `README.md` (this file) appears on your GitHub profile.
